@@ -1,36 +1,77 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+Avatar Chat
 
-## Getting Started
+A modern AI Avatar Chat interface built with Next.js.
 
-First, run the development server:
+📌 Project Overview
 
-```bash
+Avatar Chat is a web application focused on creating an interactive chat experience with a visual avatar interface.
+
+The project was developed to practice building modern web interfaces with Next.js, React, and JavaScript, with a focus on component organization, user interaction, and responsive design.
+
+✨ Features
+
+- Interactive avatar chat interface
+- Modern and responsive user interface
+- Chat-oriented user experience
+- Organized application structure
+- Static and public assets management
+- Data organization within the application
+
+🛠️ Technologies
+
+- Next.js
+- React
+- JavaScript
+- CSS
+- HTML
+- Git & GitHub
+
+📂 Project Structure
+
+avatar-app/
+│
+├── app/          # Application pages and components
+├── data/         # Application data
+├── public/       # Public assets
+├── package.json  # Project dependencies and scripts
+├── next.config.mjs
+├── jsconfig.json
+└── README.md
+
+⚙️ Installation
+
+Clone the repository:
+
+git clone https://github.com/SALMA1905/avatar-app.git
+cd avatar-app/avatar-app
+
+Install dependencies:
+
+npm install
+
+Start the development server:
+
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open your browser at:
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+http://localhost:3000
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+🎯 Skills Demonstrated
 
-## Learn More
+This project allowed me to practice:
 
-To learn more about Next.js, take a look at the following resources:
+- Next.js development
+- React-based UI development
+- JavaScript
+- Responsive web interfaces
+- Application structure and organization
+- Git and GitHub
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+👩‍💻 Author
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Salma Oulboughaz
 
-## Deploy on Vercel
+Junior Full Stack Developer | Java • Spring Boot • React • Next.js • PHP • SQL • Python
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+GitHub: https://github.com/SALMA1905
